@@ -63,7 +63,7 @@ enableRobotsTXT = true
       title = "VitaKernels: Unlocking Hidden Speedups in Scientific AI via Agentic GPU Kernel Optimization"
       selected = true
       topics = ["LLMs", "AI4Science"]
-      content = "**Xinwu Ye**&#42;, Ziyang Cheng&#42;, Yuqi Guo, Fan Zhang, [Jielin Feng](https://scholar.google.com/citations?user=m4P-8NMAAAAJ), [Hao Li](https://howardli1984.github.io/), [Yijingxiu Lu](https://solanoon.github.io/), [Ziqi Gao](https://ziqigao-tsinghua.github.io/), [Yu Li](https://yu-li.github.io/), [He Cao](https://github.com/Ciaohe), [Shenghua Gao](https://scholar.google.com/citations?user=fe-1v0MAAAAJ&hl=en)."
+      content = "**Xinwu Ye**&#42;, [Ziyang Cheng](https://scholar.google.com/citations?user=lko0tKYAAAAJ&hl=en)&#42;, [Yuqi Guo](https://scholar.google.com/citations?user=guNAr_QAAAAJ&hl=zh-CN), [Fan Zhang](https://scholar.google.com/citations?user=6aqw6jEAAAAJ), [Jielin Feng](https://scholar.google.com/citations?user=m4P-8NMAAAAJ), [Hao Li](https://howardli1984.github.io/), [Yijingxiu Lu](https://solanoon.github.io/), [Ziqi Gao](https://ziqigao-tsinghua.github.io/), [Yu Li](https://yu-li.github.io/), [He Cao](https://github.com/Ciaohe), [Shenghua Gao](https://scholar.google.com/citations?user=fe-1v0MAAAAJ&hl=en)."
       [[params.achievements.items.links]]
         url = "https://arxiv.org/abs/2612.22237v1"
         name = "paper"
