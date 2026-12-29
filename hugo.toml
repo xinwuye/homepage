@@ -60,6 +60,15 @@ enableRobotsTXT = true
     content = "* represents equal contribution and co-first authorship. ✉ represents corresponding author."
 
     [[params.achievements.items]]
+      title = "Sequence-Native Foundation Models for Single-Domain Antibody Representation and Design"
+      selected = true
+      topics = ["AI4Science"]
+      content = "**Xinwu Ye**, [Yijingxiu Lu](https://solanoon.github.io/), Benyu Zhou, Tongyu Wu, Yuanlong Feng, Yikai Wu, Yulin Zhang, [Tengbo Zhang](https://hk.linkedin.com/in/tengbozhang), [Jiwei Zhang](https://immunocan.com/index.php/en-us/about), [He Cao](https://github.com/Ciaohe), [Shenghua Gao](https://scholar.google.com/citations?user=fe-1v0MAAAAJ&hl=en)."
+      [[params.achievements.items.links]]
+        url = "https://arxiv.org/abs/2612.44950"
+        name = "paper"
+
+    [[params.achievements.items]]
       title = "VitaKernels: Unlocking Hidden Speedups in Scientific AI via Agentic GPU Kernel Optimization"
       selected = true
       topics = ["LLMs", "AI4Science"]
